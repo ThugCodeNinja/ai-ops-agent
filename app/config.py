@@ -1,0 +1,3 @@
+OLLAMA_MODEL = "qwen2.5:7b-instruct-q4_0"
+LOG_LEVEL = "INFO"
+MAX_LOGS_CHARS = 5000

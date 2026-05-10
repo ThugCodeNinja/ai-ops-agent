@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+pydantic
+python-json-logger
+redis
